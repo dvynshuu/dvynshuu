@@ -6,12 +6,6 @@
 222222     222      22    22   22  222222   22   22   22222
 ```
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/portrait-light.svg">
-  <img alt="Divyanshu Singh portrait in ASCII 2s" src="./assets/portrait-light.svg" width="320">
-</picture>
-
 **Divyanshu Singh** · Founder at [ReAlign](https://getrealign.in).  
 Product engineer building local-first apps, encrypted software, and web graphics.
 
