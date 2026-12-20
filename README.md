@@ -1,12 +1,6 @@
-```text
-222222   22   22  22  22  222  22   222222  22   22  22   22
-22   22  22   22  22  22  2222 22  22       22   22  22   22
-22   22  22   22   2222   22 2222   22222   2222222  22   22
-22   22   22 22     22    22  222       22  22   22  22   22
-222222     222      22    22   22  222222   22   22   22222
-```
+# Divyanshu Singh
 
-**Divyanshu Singh** · Founder at [ReAlign](https://getrealign.in).  
+Founder at [ReAlign](https://getrealign.in).  
 Product engineer building local-first apps, encrypted software, and web graphics.
 
 [dvynshu.netlify.app](https://dvynshu.netlify.app) · [X](https://x.com/dvynshuu) · [LinkedIn](https://www.linkedin.com/in/divyanshu-singh-82847a309/) · [dvynshuu@gmail.com](mailto:dvynshuu@gmail.com)
